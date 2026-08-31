@@ -55,25 +55,25 @@ Currently interested in:
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Stats
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Abhiram86&show_icons=true&theme=radical&hide_border=true"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram86&layout=compact&theme=radical&hide_border=true&langs_count=8"
-    height="180"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Abhiram86&theme=dark&hide_border=true"
-    height="180"
-  />
-</p>
+<a href="https://github.com/Abhiram86">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhiram86&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+</a>
+
+<a href="https://github.com/Abhiram86">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram86&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Abhiram86">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhiram86&theme=radical&hide_border=true" />
+</a>
+
+</div>
 
 ---
 
