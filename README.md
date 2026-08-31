@@ -10,18 +10,15 @@
 
 <!-- Stats -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abhiram86&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram86&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Abhiram86&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram86&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages"/>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=Abhiram86&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </div>
 
 <!-- Streak -->
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhiram86&theme=dark&hide_border=true" alt="Streak stats"/>
-</div>
-
-<!-- Trophy -->
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Abhiram86&theme=darkhub&margin-w=15&margin-h=15&no-bg=true&column=6" alt="Trophy"/>
 </div>
 
 <!-- Tech Stack -->
@@ -52,12 +49,6 @@
 | [EventSync](https://github.com/Abhiram86/event_sync) | Real-time event check-in app | React Native, GraphQL, Socket.io |
 | [Vaultdrive](https://github.com/Abhiram86/vaultdrive_client) | Cloud storage web app | TypeScript, Bun, Role-based access |
 | [EchoTune](https://github.com/Abhiram86/echotune) | Go terminal music player | Bubbletea, mpv, yt-dlp |
-
-## 🏆 Achievements
-
-- **Publications:** 3 peer-reviewed research papers (LION20, Italy)
-- **Test ranks:** JEE Advanced rank 11802 | JEE Main rank 24545 (2023)
-- **Open source:** 44 public repositories, 109+ stars on GitHub
 
 <!-- Activity graph -->
 <div align="center">
