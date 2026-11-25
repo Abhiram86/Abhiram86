@@ -3,9 +3,7 @@
 Systems & full-stack engineer (B.Tech CSE, IIIT Naya Raipur '27).  
 I build engines from scratch, profile them until the bottlenecks stop lying, and ship them.
 
-**Currently:**
-- Designing a single-model C++/CUDA inference engine targeting `LFM3-1.7B` (`Q4_0`) on a 4 GB VRAM budget—chasing hybrid prefix-cache hits and batch throughput over generic frameworks.
-- Open to **Jan–Jun 2027 6-month SDE / Systems internships** and **2027 New Grad** roles.
+Open to **Jan–Jun 2027 6-month SDE / Systems internships** and **2027 New Grad** roles.
 
 ---
 
