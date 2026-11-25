@@ -1,96 +1,36 @@
-# Hi there, I'm Abhiram 👋
+# Abhiram Alla
 
-**Full-stack developer @ IIIT Naya Raipur · AI product engineer · Building on-device agents**
+Systems & full-stack engineer (B.Tech CSE, IIIT Naya Raipur '27).  
+I build engines from scratch, profile them until the bottlenecks stop lying, and ship them.
 
-I build products across the stack — from **React/Next.js frontends** and **Go/Node.js backends** to **AI-powered applications and on-device agents**.
-
-Currently interested in:
-
-* 🤖 On-device AI & agentic applications
-* ⚡ Fast, developer-focused products
-* 🌐 Full-stack TypeScript & Go
-* 📊 Local-first data processing
-* 📱 Cross-platform mobile development
+**Currently:**
+- Designing a single-model C++/CUDA inference engine targeting `LFM3-1.7B` (`Q4_0`) on a 4 GB VRAM budget—chasing hybrid prefix-cache hits and batch throughput over generic frameworks.
+- Open to **Jan–Jun 2027 6-month SDE / Systems internships** and **2027 New Grad** roles.
 
 ---
 
-## 🚀 Featured Projects
+### Selected Work
 
-| Project                                                          | Description                                                                  | Tech                                  |
-| :--------------------------------------------------------------- | :--------------------------------------------------------------------------- | :------------------------------------ |
-| **[Errand](https://github.com/Abhiram86/errand)**                | On-device AI agent for Android                                               | Flutter · OpenAI APIs · SQLite        |
-| **[DataRover](https://datarover.vercel.app/)**                   | AI-powered workspace for exploring and analyzing data locally in the browser | DuckDB-WASM · Pyodide · Vercel AI SDK |
-| **[TransNet](https://github.com/Abhiram86/transnet/releases)**   | Offline peer-to-peer file transfer for Android                               | Go · React Native · Expo Modules      |
-| **[EventSync](https://github.com/Abhiram86/event_sync)**         | Real-time event check-in and management platform                             | React Native · GraphQL · Socket.io    |
-| **[Vaultdrive](https://github.com/Abhiram86/vaultdrive_client)** | Cloud storage application with role-based access control                     | TypeScript · Bun                      |
-| **[EchoTune](https://github.com/Abhiram86/echotune)**            | Terminal-based music player built in Go                                      | Go · Bubble Tea · mpv · yt-dlp        |
-
----
-
-## 🛠️ Tech Stack
-
-### Languages & Frameworks
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript\&logoColor=fff\&style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript\&logoColor=000\&style=flat-square)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go\&logoColor=fff\&style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=fff\&style=flat-square)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react\&logoColor=000\&style=flat-square)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs\&logoColor=fff\&style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs\&logoColor=fff\&style=flat-square)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter\&logoColor=fff\&style=flat-square)
-
-### Backend & Data
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql\&logoColor=fff\&style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis\&logoColor=fff\&style=flat-square)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql\&logoColor=fff\&style=flat-square)
-![DuckDB](https://img.shields.io/badge/DuckDB-E9E7E7?logo=duckdb\&logoColor=000\&style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase\&logoColor=000\&style=flat-square)
-
-### Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker\&logoColor=fff\&style=flat-square)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss\&logoColor=fff\&style=flat-square)
+| Project | What it actually does | Stack |
+| :--- | :--- | :--- |
+| **[ledger_engine](https://github.com/Abhiram86/ledger_engine)** | ACID double-entry financial ledger in 1-statement CTE SQL. Sustains **3,778 req/s @ 54 ms p95** in **340 MB RAM** (`synchronous_commit=on`), 0 deadlocks/overdrafts, 5s checkpoint reconcile. | `Go` `PostgreSQL` `k6` `Docker` |
+| **[errand](https://github.com/Abhiram86/errand)** | Zero-root autonomous Android AI agent: 17 system intents, sandboxed shell with destructive-op gates, in-app browser agent, local SQLite memory, and atomic OTA self-updates. | `Flutter` `Kotlin` `SQLite/Drift` |
+| **[datarover](https://github.com/Abhiram86/datarover)** · [live](https://datarover.vercel.app) | Zero-server AI data workspace executing full SQL and Python entirely in-browser over CSV/Excel with persistent Postgres sessions. | `Next.js` `DuckDB-WASM` `Pyodide` `Drizzle` |
+| **[transnet](https://github.com/Abhiram86/transnet)** | Router-free, offline P2P file transfer: Go UDP discovery + TCP streaming engine bridged to React Native via `gomobile` and a custom Kotlin Expo module. | `Go` `Kotlin` `React Native` |
+| **[echotune](https://github.com/Abhiram86/echotune)** | Terminal YouTube music player with concurrent search and `mpv`/`yt-dlp` streaming running at **<3% CPU**. | `Go` `Bubble Tea` `mpv` |
 
 ---
 
-## 📊 GitHub Stats
+### Toolbox
 
-<div align="center">
-
-<a href="https://github.com/Abhiram86">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhiram86&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-</a>
-
-<a href="https://github.com/Abhiram86">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram86&layout=compact&theme=radical&hide_border=true&langs_count=8" />
-</a>
-
-<br/>
-
-<a href="https://github.com/Abhiram86">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhiram86&theme=radical&hide_border=true" />
-</a>
-
-</div>
+- **Languages:** `Go` · `TypeScript` · `Python` · `C++` · `SQL` · `Kotlin` · `Dart` · `Bash`
+- **Backend & Systems:** `PostgreSQL` · `Redis` · `SQLite` · `Node.js` · `Express` · `Flask` · `GraphQL` · `WebSockets` · `TCP/UDP` · `Docker` · `Linux` · `k6`
+- **Frontend & Mobile:** `React` · `Next.js` · `React Native` · `Flutter` · `TanStack` · `Drizzle`
+- **AI & Data:** `LLM Agents` · `DuckDB-WASM` · `Pyodide` · `PyTorch` · `Vercel AI SDK`
 
 ---
 
-## 🌐 Connect
+### Research & Links
 
-<p align="center">
-  <a href="https://github.com/Abhiram86">
-    <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff&style=for-the-badge" />
-  </a>
-  <a href="https://linkedin.com/in/alla-abhiram-0684512ab">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=fff&style=for-the-badge" />
-  </a>
-  <a href="mailto:abhiramalla86@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=fff&style=for-the-badge" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Building things that are fast, useful, and increasingly intelligent.</i>
-</p>
+- **Publications:** 3 peer-reviewed papers — latest accepted at **LION 20 (Springer LNCS)**, Milan (Jun 2026).
+- **Links:** [Portfolio](https://abhiram-alla.vercel.app) · [LinkedIn](https://linkedin.com/in/alla-abhiram-0684512ab) · [Email](mailto:abhiramalla86@gmail.com)
